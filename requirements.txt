@@ -1,0 +1,9 @@
+gradio==6.4.0
+llama-index==0.14.12
+llama-index-vector-stores-qdrant
+llama-index-postprocessor-cohere-rerank==0.5.1
+llama-index-embeddings-huggingface==0.6.1
+qdrant-client
+cohere==5.18.0
+openai
+llama-index-llms-perplexity
