@@ -16,11 +16,11 @@ An example chatbot using [Gradio](https://gradio.app), [`huggingface_hub`](https
 
                                                     
                                                     
-                                                    AI Tutor Chatbot 🤖
+                                         AI Tutor Chatbot 🤖
 AI Tutor is an intelligent chatbot application built with LLamaIndex and RAG (Retrieval-Augmented Generation) techniques.
 It is designed to answer questions strictly related to AI, ML, and their subfields. Questions outside of AI will not be answered.
 
-                                                   Functionalities
+                                        Functionalities
 
 Metadata Filtering:
 Filter retrievals by keywords or metadata for more precise results.
@@ -37,15 +37,14 @@ Evaluates retrieval and answer quality using Faithfulness and Answer Relevance m
 Additional Data Sources:
 Incorporates external sources beyond the course material to improve answer coverage.
 
-                                                    Cost Estimation
+                                        Cost Estimation
 The chatbot is optimized for low-cost experimentation.
 Estimated cost to try all features: ~$0.50 or less
 This includes all functionalities: LLM responses, reranking, and context augmentation.
 
-                                                  Evaluation Results
+                                        Evaluation Results
 The RAG system has been evaluated using faithfulness and answer relevance metrics:
-        Metric	          Score
-        Faithfulness	  0.93
-        Answer Relevance  0.93
+        Faithfulness -  0.93
+        Answer Relevance - 0.93
 This indicates highly accurate, grounded, and relevant answers for AI-related queries.
 
